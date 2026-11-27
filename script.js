@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
             gameMovesLabel: "Langkah: ",
             gameResetBtn: "🔄 Ulangi",
             rewardTitle: "Kupon Terbuka!",
-            rewardDesc: '"Berlaku untuk 1 Pelukan & Ciuman Hangat Tanpa Batas kapan pun kamu mau!"',
+            rewardDesc: '"Berlaku untuk satu orang yang boleh cerewet, manja, ngambek, dan tetap jadi kesayanganku."',
             rewardCode: "KODE: BOYFRIEND-LOVE-FOREVER ♡",
 
             // Section 3
