@@ -215,7 +215,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Midnight at the start of December 29 in each fixed time zone.
     const countdowns = [
-        { id: 'countdown-wib', offsetHours: 7 },
         { id: 'countdown-jst', offsetHours: 9 }
     ];
     const countdownUnits = ['countdownDays', 'countdownHours', 'countdownMinutes', 'countdownSeconds'];

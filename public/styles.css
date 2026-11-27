@@ -437,7 +437,7 @@ body.sketchbook-body.is-locked {
     font: 700 1.15rem/1.1 var(--font-handwriting);
 }
 
-.countdown-clocks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.countdown-clocks { display: grid; grid-template-columns: 1fr; gap: 8px; }
 .countdown-clock { min-width: 0; padding: 8px 5px 6px; border: 1px solid #D0E2FF; border-radius: 10px; background: #FFFFFF; text-align: center; }
 .countdown-clock h2 { margin-bottom: 5px; font: 700 0.68rem/1.2 var(--font-body); color: var(--ink-color); }
 .countdown-units { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
