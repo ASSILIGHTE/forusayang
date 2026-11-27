@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
             finalSubtext: "Thank you for being you.",
             finalPromise: "“Still choosing you, every day.”",
             oneMoreBtn: "One more thing… ♡",
-            footerText: "Made with all my heart ♡ Happy Boyfriend Day!",
+            footerText: "Made with all my heart ♡ Happy Birthday Sayang",
 
             // Modals
             surpriseTitle: "You are my whole world!",
