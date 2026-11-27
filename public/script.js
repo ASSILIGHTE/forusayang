@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
             musicSectionBadge: "Musik Favorit 🎵",
             musicSectionTitle: "Lagu Favorit Kita 🎶",
             musicSectionDesc: "Dengarkan lagu spesial ini sambil menikmati buku kenangan!",
-            cassetteTitle: "HAPPY BIRTHDAY ♡",
+            cassetteTitle: "HAPPY BIRTHDAY♡",
             songTitle: "Melodi Spesial Kita 🎶",
             songArtist: "Musik Latar Pengiring Kenangan ♡",
 
@@ -66,10 +66,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Section 3
             noteDate: "Happy Birthday, sayang 🤍",
-            noteHeading: "“Happy Birthday, sayang 🤍”",
-            noteP1: "Terima kasih sudah hadir di hidup aku, sudah selalu menemani, mendengarkan, memahami, dan menerima aku apa adanya. Terima kasih untuk semua perhatian, kesabaran, waktu, dan kasih sayang yang kamu kasih ke aku.",
-            noteP2: "Aku mungkin nggak selalu bisa mengungkapkan semuanya dengan kata-kata, tapi aku benar-benar bersyukur punya kamu. Aku sayang banget sama kamu, lebih dari yang bisa aku jelaskan. Aku berharap kita bisa terus bersama, saling menjaga, saling menguatkan, dan melewati banyak hal bersama.",
-            noteP3: "Terima kasih sudah menjadi seseorang yang begitu berarti buat aku. Aku sayang kamu sepenuh hati, hari ini, besok, dan seterusnya. 🤍🫶🏻 ",
+            noteHeading: "“selamat ulang tahun, semoga hal-hal baik slalu membersamaimu. 🤍”",
+            noteP1: "selamat tiba di usia yang baru. semoga hidup selalu menitipkan hal-hal baik di sepanjang jalanmu. semoga setiap langkah yang yang kau tempuh membawamu lebih dekat pada apa-apa yang selama ini kau doakan. teruslah bertumbuh, meski perjalananmu kelak membawa ke tempat-tempat yang belum kau kenal.",
+            noteP2: "semoga setiap proses yang kau lalui perlahan membentukmu menjadi seseorang yang kelak kau banggakan, tanpa harus tergesa-gesa menjadi siapa-siapa.",
+            noteP3: " semoga Tuhan senantiasa menjaga senyummu, melapangkan hatimu, dan menjauhkanmu dari segala hal yang membuatmu kehilangan keduanya. semoga di mana pun langkahmu berlabuh, kau selaiu menemukan alasan untuk baik-baik saja. 🤍🫶🏻 ",
             noteSig: 'Selalu milikmu,<br><span class="handwritten-sig">Dengan seluruh cintaku ♡</span>',
 
             // Section 4
@@ -77,11 +77,11 @@ document.addEventListener('DOMContentLoaded', () => {
             justUsQuote: "“Orang favoritku untuk diajak jail, ketawa bareng, dan bikin kenangan indah.”",
 
             // Final Section
-            finalTitle: "Selamat Hari Pacar ♡",
+            finalTitle: "Happy Birthday ♡",
             finalSubtext: "Terima kasih sudah menjadi dirimu sendiri.",
-            finalPromise: "“Masih tetap memilihmu, setiap hari.”",
+            finalPromise: "“Aku mungkin nggak selalu bisa mengungkapkan semuanya dengan kata-kata, tapi aku benar-benar bersyukur punya kamu. Aku sayang banget sama kamu, lebih dari yang bisa aku jelaskan. Aku berharap kita bisa terus bersama, saling menjaga, saling menguatkan, dan melewati banyak hal bersama.”",
             oneMoreBtn: "Satu hal lagi… ♡",
-            footerText: "Dibuat dengan segenap hatiku ♡ Selamat Hari Pacar!",
+            footerText: "Dibuat dengan segenap hatiku ♡ Happy Birthday!",
 
             // Modals
             surpriseTitle: "Kamu adalah seluruh duniaku!",
@@ -132,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
             musicSectionBadge: "Favorite Song 🎵",
             musicSectionTitle: "Our Favorite Song 🎶",
             musicSectionDesc: "Listen to this special melody while browsing our memories!",
-            cassetteTitle: "HAPPY BIRTHDAY ♡",
+            cassetteTitle: "HAPPY BIRTHDAY♡",
             songTitle: "Our Special Melody 🎶",
             songArtist: "Background Music for Us ♡",
 
@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
             finalSubtext: "Thank you for being you.",
             finalPromise: "“Still choosing you, every day.”",
             oneMoreBtn: "One more thing… ♡",
-            footerText: "Made with all my heart ♡ Happy Birthday Sayang",
+            footerText: "Made with all my heart ♡ Happy Birthday!",
 
             // Modals
             surpriseTitle: "You are my whole world!",

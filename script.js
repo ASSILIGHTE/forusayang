@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Final Section
             finalTitle: "Happy Birthday ♡",
             finalSubtext: "Terima kasih sudah menjadi dirimu sendiri.",
-            finalPromise: "“Masih tetap memilihmu, setiap hari.”",
+            finalPromise: "“Aku mungkin nggak selalu bisa mengungkapkan semuanya dengan kata-kata, tapi aku benar-benar bersyukur punya kamu. Aku sayang banget sama kamu, lebih dari yang bisa aku jelaskan. Aku berharap kita bisa terus bersama, saling menjaga, saling menguatkan, dan melewati banyak hal bersama.”",
             oneMoreBtn: "Satu hal lagi… ♡",
             footerText: "Dibuat dengan segenap hatiku ♡ Happy Birthday!",
 
