@@ -14,6 +14,12 @@ document.addEventListener('DOMContentLoaded', () => {
             txtBoyfriend: "BIRTHDAY",
             txtDay: "SAYANG♡",
             heroSubtext: "Aku buat sesuatu yang manis khusus buat ulang tahun, untuk orang terfavorit terganteng sedunia.",
+            countdownHeading: "Happy Birthday Sayang ♡",
+            countdownJakarta: "🇮🇩 Indonesia (WIB)",
+            countdownJapan: "🇯🇵 Jepang (JST)",
+            countdownTargetWib: "29 Desember 2026 · 00.00",
+            countdownTargetJst: "29 Desember 2026 · 00.00",
+            countdownDays: "Hari", countdownHours: "Jam", countdownMinutes: "Menit", countdownSeconds: "Detik",
             questionHeader: "KAMU MAU LIHAT HADIAH DARI AKU?",
             btnYes: "Mau! ♡",
             btnNo: "Enggak",
@@ -23,15 +29,15 @@ document.addEventListener('DOMContentLoaded', () => {
             sec1Badge: "Bagian 01",
             sec1Title: "Hal-Hal yang Aku Suka Dari Kamu... ♡",
             note1Text: "senyuman kamu :)",
-            note1Sub: "Selalu bikin hariku mendadak cerah setiap hari!",
-            note2Text: "bercandaan garing kamu",
-            note2Sub: "Bahkan lelucon paling garing yang tetep bikin aku ketawa ngakak.",
+            note1Sub: "meski kamu Jarang senyum, tapi sekalinya senyum... manisnya kebangetan bikin pingsan deh hahaha!",
+            note2Text: "keberadaan kamu",
+            note2Sub: "kamu jarang bercanda, tapi bikin aku ketawa terus. aneh tapi lucu.tanpa disadari hal kecil pun kamu dah bikin aku bahagia, cukup ada aja udah bikin aku seneng terus.",
             note3Text: "cara kamu perhatian",
-            note3Sub: "Selalu perhatian, penyayang, dan sering nanyain kabarku.",
+            note3Sub: "Selalu nanyain kabarku, ngingetin aku makan, dan selalu ada pas aku lagi capek. Perhatianmu sederhana, tapi bikin aku ngerasa disayang banget.",
             note4Text: "sisi konyol kamu",
-            note4Sub: "Saat kamu joget lucu & pake suara aneh pas lagi berdua aja.",
+            note4Sub: "Saat kamu joget tiba-tiba pas kita VC, aku nggak tau apa yang kamu lakuin, tapi lucu banget dan bikin aku ketawa lepas. Apalagi pas kamu pake suara anime cewe, hahaha itu luar biasa banget!.",
             note5Text: "ya… kamu ♡",
-            note5Sub: "Semua hal tentang kamu. Apa adanya kamu, setiap hari.",
+            note5Sub: "Semua hal tentang kamu. Apa adanya kamu, setiap hari. Aku suka semuanya kecuali kamu bikin aku kesellll hhe.",
             tapHint: "tekan aku! ♡",
 
             // Section 2
@@ -91,6 +97,12 @@ document.addEventListener('DOMContentLoaded', () => {
             txtBoyfriend: "Boyfriend",
             txtDay: "DAY ♡",
             heroSubtext: "I made a little something for my favorite person.",
+            countdownHeading: "Counting down to our special day ♡",
+            countdownJakarta: "🇮🇩 Indonesia (WIB)",
+            countdownJapan: "🇯🇵 Japan (JST)",
+            countdownTargetWib: "December 29, 2026 · 12:00 AM",
+            countdownTargetJst: "December 29, 2026 · 12:00 AM",
+            countdownDays: "Days", countdownHours: "Hours", countdownMinutes: "Minutes", countdownSeconds: "Seconds",
             questionHeader: "DO YOU WANT TO SEE YOUR GIFT?",
             btnYes: "Yes ♡",
             btnNo: "No",
@@ -200,6 +212,36 @@ document.addEventListener('DOMContentLoaded', () => {
             langBtnText.textContent = lang === 'id' ? '🇮🇩 ID | 🇬🇧 EN' : '🇬🇧 EN | 🇮🇩 ID';
         }
     }
+
+    // Midnight at the start of December 29 in each fixed time zone.
+    const countdowns = [
+        { id: 'countdown-wib', offsetHours: 7 },
+        { id: 'countdown-jst', offsetHours: 9 }
+    ];
+    const countdownUnits = ['countdownDays', 'countdownHours', 'countdownMinutes', 'countdownSeconds'];
+
+    function updateCountdownLabels(dict) {
+        document.querySelectorAll('.countdown-unit-label').forEach((label, index) => {
+            label.textContent = dict[countdownUnits[index % 4]];
+        });
+    }
+
+    function updateCountdowns() {
+        const now = Date.now();
+        countdowns.forEach(({ id, offsetHours }) => {
+            const container = document.getElementById(id);
+            if (!container) return;
+            const target = Date.UTC(2026, 11, 29, -offsetHours, 0, 0);
+            const seconds = Math.max(0, Math.floor((target - now) / 1000));
+            const values = [Math.floor(seconds / 86400), Math.floor((seconds % 86400) / 3600), Math.floor((seconds % 3600) / 60), seconds % 60];
+            container.innerHTML = values.map((value, index) =>
+                `<div class="countdown-unit"><span class="countdown-value">${String(value).padStart(2, '0')}</span><span class="countdown-unit-label">${i18n[currentLang][countdownUnits[index]]}</span></div>`
+            ).join('');
+            container.closest('.countdown-clock')?.classList.toggle('countdown-finished', target <= now);
+        });
+    }
+    updateCountdowns();
+    window.setInterval(updateCountdowns, 1000);
 
     const langToggleBtn = document.getElementById('lang-toggle-btn');
     if (langToggleBtn) {

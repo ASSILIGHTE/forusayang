@@ -420,6 +420,33 @@ body.sketchbook-body.is-locked {
     margin-top: 6px;
 }
 
+.dual-countdown {
+    width: 100%;
+    margin: 14px auto 12px;
+    padding: 10px 12px 12px;
+    border: 1.8px dashed #B99C7D;
+    border-radius: 14px;
+    background: #FFFCF5;
+    box-shadow: 2px 3px 0 rgba(44, 34, 30, 0.12);
+}
+
+.countdown-heading {
+    margin-bottom: 8px;
+    text-align: center;
+    color: var(--ink-soft);
+    font: 700 1.15rem/1.1 var(--font-handwriting);
+}
+
+.countdown-clocks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.countdown-clock { min-width: 0; padding: 8px 5px 6px; border: 1px solid #E8DCCB; border-radius: 10px; background: #FFFFFF; text-align: center; }
+.countdown-clock h2 { margin-bottom: 5px; font: 700 0.68rem/1.2 var(--font-body); color: var(--ink-color); }
+.countdown-units { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
+.countdown-unit { display: flex; min-width: 0; flex-direction: column; align-items: center; }
+.countdown-value { color: var(--accent-rose); font: 700 clamp(1rem, 2.1vw, 1.35rem)/1 var(--font-heading); font-variant-numeric: tabular-nums; }
+.countdown-unit-label { margin-top: 3px; color: var(--ink-soft); font: 600 0.52rem/1.1 var(--font-body); }
+.countdown-target { margin-top: 6px; color: #7B6A60; font: 600 0.56rem/1.2 var(--font-body); }
+.countdown-finished .countdown-value { color: #76965C; }
+
 .question-pill-header {
     background: var(--ink-color);
     color: #FFFFFF;
@@ -1817,6 +1844,15 @@ body.sketchbook-body.is-locked {
         max-width: 100%;
         margin-top: 4px;
     }
+
+    .dual-countdown { margin: 10px auto; padding: 9px 7px; }
+    .countdown-heading { font-size: 1.05rem; }
+    .countdown-clocks { gap: 5px; }
+    .countdown-clock { padding: 7px 3px 5px; }
+    .countdown-clock h2 { font-size: 0.61rem; }
+    .countdown-value { font-size: 1rem; }
+    .countdown-unit-label { font-size: 0.45rem; }
+    .countdown-target { font-size: 0.49rem; }
 
     .question-pill-header {
         font-size: 0.68rem;
