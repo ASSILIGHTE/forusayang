@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Section 3
             noteDate: "Happy Birthday, sayang 🤍",
             noteHeading: "“selamat ulang tahun, semoga hal-hal baik slalu membersamaimu. 🤍”",
-            noteP1: "selamat tiba di usia yang baru. semoga hidup selalu menitipkan hal-hal baik di sepanjang jalanmu. semoga setiap langkah yang yang kamu tempuh membawamu lebih dekat pada apa-apa yang selama ini kamu doakan. teruslah bertumbuh, meski perjalananmu kelak membawa ke tempat-tempat yang belum kamu kenal.",
+            noteP1: "selamat tiba di usia yang baru. semoga hidup selalu menitipkan hal-hal baik di sepanjang jalanmu. semoga setiap langkah yang kamu tempuh membawamu lebih dekat pada apa-apa yang selama ini kamu doakan. teruslah bertumbuh, meski perjalananmu kelak membawa ke tempat-tempat yang belum kamu kenal.",
             noteP2: "semoga setiap proses yang kamu lalui perlahan membentukmu menjadi seseorang yang kelak kamu banggakan, tanpa harus tergesa-gesa menjadi siapa-siapa.",
             noteP3: " semoga Tuhan senantiasa menjaga senyummu, melapangkan hatimu, dan menjauhkanmu dari segala hal yang membuatmu kehilangan keduanya. semoga di mana pun langkahmu berlabuh, kamu selaiu menemukan alasan untuk baik-baik saja. 🤍🫶🏻 ",
             noteSig: 'Selalu milikmu,<br><span class="handwritten-sig">Dengan seluruh cintaku ♡</span>',
