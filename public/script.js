@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
             musicSectionBadge: "Musik Favorit 🎵",
             musicSectionTitle: "Lagu Favorit Kita 🎶",
             musicSectionDesc: "Dengarkan lagu spesial ini sambil menikmati buku kenangan!",
-            cassetteTitle: "Boyfriend Day Special OST ♡",
+            cassetteTitle: "HAPPY BIRTHDAY ♡",
             songTitle: "Melodi Spesial Kita 🎶",
             songArtist: "Musik Latar Pengiring Kenangan ♡",
 
@@ -65,8 +65,8 @@ document.addEventListener('DOMContentLoaded', () => {
             rewardCode: "KODE: BOYFRIEND-LOVE-FOREVER ♡",
 
             // Section 3
-            noteDate: "Happy Boyfriend Day, sayang 🤍",
-            noteHeading: "“Happy Boyfriend Day, sayang 🤍”",
+            noteDate: "Happy Birthday, sayang 🤍",
+            noteHeading: "“Happy Birthday, sayang 🤍”",
             noteP1: "Terima kasih sudah hadir di hidup aku, sudah selalu menemani, mendengarkan, memahami, dan menerima aku apa adanya. Terima kasih untuk semua perhatian, kesabaran, waktu, dan kasih sayang yang kamu kasih ke aku.",
             noteP2: "Aku mungkin nggak selalu bisa mengungkapkan semuanya dengan kata-kata, tapi aku benar-benar bersyukur punya kamu. Aku sayang banget sama kamu, lebih dari yang bisa aku jelaskan. Aku berharap kita bisa terus bersama, saling menjaga, saling menguatkan, dan melewati banyak hal bersama.",
             noteP3: "Terima kasih sudah menjadi seseorang yang begitu berarti buat aku. Aku sayang kamu sepenuh hati, hari ini, besok, dan seterusnya. 🤍🫶🏻 ",
@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Modals
             surpriseTitle: "Kamu adalah seluruh duniaku!",
-            surpriseBody: "Terima kasih sudah jadi pacar yang paling penyayang, sabar, lucu, dan selalu mendukungku. Selamat Hari Pacar, cintaku! Aku mencintaimu selamanya! 💖✨",
+            surpriseBody: "Terima kasih sudah jadi pacar yang paling penyayang, sabar, lucu, dan selalu mendukungku cintaku! Aku mencintaimu selamanya! 💖✨",
             hugBtn: "Kirim Pelukan Virtual 🤗",
             hugSentText: "Pelukan Terkirim! 🥰💖",
             musicPlay: "Putar Lagu ♫",
@@ -132,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
             musicSectionBadge: "Favorite Song 🎵",
             musicSectionTitle: "Our Favorite Song 🎶",
             musicSectionDesc: "Listen to this special melody while browsing our memories!",
-            cassetteTitle: "Boyfriend Day Special OST ♡",
+            cassetteTitle: "HAPPY BIRTHDAY ♡",
             songTitle: "Our Special Melody 🎶",
             songArtist: "Background Music for Us ♡",
 
@@ -148,7 +148,7 @@ document.addEventListener('DOMContentLoaded', () => {
             rewardCode: "CODE: BOYFRIEND-LOVE-FOREVER ♡",
 
             // Section 3
-            noteDate: "Date: Happy Boyfriend Day ✨",
+            noteDate: "Date: Happy Birthday ✨",
             noteHeading: "“You make ordinary days feel a little more special.”",
             noteP1: "Sometimes I stop and wonder how I got so lucky to have you in my life. You make me feel safe, happy, and truly seen.",
             noteP2: "Even on the quietest, ordinary days, just talking to you or seeing your smile instantly turns everything around. Thank you for always listening, for comforting me, and for being my absolute favorite person in the world.",
@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
             justUsQuote: "“My favorite person to annoy, laugh with, and make memories with.”",
 
             // Final Section
-            finalTitle: "Happy Boyfriend Day ♡",
+            finalTitle: "Happy Birthday ♡",
             finalSubtext: "Thank you for being you.",
             finalPromise: "“Still choosing you, every day.”",
             oneMoreBtn: "One more thing… ♡",
@@ -167,7 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Modals
             surpriseTitle: "You are my whole world!",
-            surpriseBody: "Thank you for being the most loving, patient, funny, and supportive boyfriend ever. Happy Boyfriend Day, my love! I love you endlessly! 💖✨",
+            surpriseBody: "Thank you for being the most loving, patient, funny, and supportive boyfriend ever. Happy Birthday, my love! I love you endlessly! 💖✨",
             hugBtn: "Send Virtual Hug 🤗",
             hugSentText: "Hug Sent! 🥰💖",
             musicPlay: "Play Song ♫",
@@ -747,7 +747,7 @@ document.addEventListener('DOMContentLoaded', () => {
             p.style.setProperty('--vx', vx);
             p.style.setProperty('--vy', vy);
             p.style.setProperty('--rot', rot);
-            p.style.color = Math.random() > 0.5 ? '#E85D75' : '#2C221E';
+            p.style.color = Math.random() > 0.5 ? '#2563EB' : '#1E3A5F';
 
             document.body.appendChild(p);
 

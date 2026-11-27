@@ -6,22 +6,22 @@
    1. COLOR PALETTE & DESIGN SYSTEM TOKENS
    -------------------------------------------------------------------------- */
 :root {
-    --bg-paper: #FAF6EE;
-    --bg-paper-alt: #F5EFE6;
-    --ink-color: #2C221E;
-    --ink-soft: #5C4C44;
+    --bg-paper: #F8FBFF;
+    --bg-paper-alt: #EEF5FF;
+    --ink-color: #1E3A5F;
+    --ink-soft: #4A6B94;
     
-    --accent-pink: #FFB7C5;
-    --accent-rose: #E85D75;
-    --accent-yellow: #FFF1A8;
-    --accent-mint: #C5E1A5;
-    --accent-soft-red: #FF5E7E;
+    --accent-pink: #93C5FD;
+    --accent-rose: #2563EB;
+    --accent-yellow: #DBEAFE;
+    --accent-mint: #BAE6FD;
+    --accent-soft-red: #3B82F6;
 
-    --note-yellow: #FFF8D6;
-    --note-pink: #FFE5EC;
-    --note-cream: #F7EBE1;
-    --note-mint: #E8F5E9;
-    --note-rose: #FFD6DF;
+    --note-yellow: #EFF6FF;
+    --note-pink: #E0F2FE;
+    --note-cream: #F8FAFC;
+    --note-mint: #DBEAFE;
+    --note-rose: #BFDBFE;
 
     --font-handwriting: 'Caveat', 'Patrick Hand', 'Gaegu', cursive;
     --font-heading: 'Patrick Hand', 'Caveat', cursive;
@@ -73,7 +73,7 @@ body.sketchbook-body.is-locked {
     pointer-events: none;
     z-index: 1;
     opacity: 0.25;
-    background-image: radial-gradient(#2C221E 0.75px, transparent 0.75px), radial-gradient(#2C221E 0.75px, #FAF6EE 0.75px);
+    background-image: radial-gradient(#1E3A5F 0.75px, transparent 0.75px), radial-gradient(#1E3A5F 0.75px, #F8FBFF 0.75px);
     background-size: 30px 30px;
     background-position: 0 0, 15px 15px;
     mix-blend-mode: multiply;
@@ -90,8 +90,8 @@ body.sketchbook-body.is-locked {
     opacity: 0.12;
     background-size: 24px 24px;
     background-image: 
-        linear-gradient(to right, rgba(44, 34, 30, 0.15) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(44, 34, 30, 0.15) 1px, transparent 1px);
+        linear-gradient(to right, rgba(30, 58, 95, 0.15) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 58, 95, 0.15) 1px, transparent 1px);
 }
 
 /* --------------------------------------------------------------------------
@@ -206,9 +206,9 @@ body.sketchbook-body.is-locked {
     position: absolute;
     height: 26px;
     width: 85px;
-    background-color: #FFE89E;
-    background-image: repeating-linear-gradient(45deg, transparent, transparent 8px, #FFF4CC 8px, #FFF4CC 16px);
-    border: 1px dashed #4A3728;
+    background-color: #DBEAFE;
+    background-image: repeating-linear-gradient(45deg, transparent, transparent 8px, #EFF6FF 8px, #EFF6FF 16px);
+    border: 1px dashed #1E3A5F;
     z-index: 20;
     pointer-events: none;
 }
@@ -260,7 +260,7 @@ body.sketchbook-body.is-locked {
     height: 160px;
     pointer-events: none;
     z-index: 4;
-    background: radial-gradient(circle at 100% 100%, #FFE0E6 0%, #FFF5F7 45%, transparent 75%);
+    background: radial-gradient(circle at 100% 100%, #DBEAFE 0%, #F0F7FF 45%, transparent 75%);
 }
 
 .welcome-content-grid {
@@ -424,10 +424,10 @@ body.sketchbook-body.is-locked {
     width: 100%;
     margin: 14px auto 12px;
     padding: 10px 12px 12px;
-    border: 1.8px dashed #B99C7D;
+    border: 1.8px dashed #93C5FD;
     border-radius: 14px;
-    background: #FFFCF5;
-    box-shadow: 2px 3px 0 rgba(44, 34, 30, 0.12);
+    background: #F8FBFF;
+    box-shadow: 2px 3px 0 rgba(30, 58, 95, 0.12);
 }
 
 .countdown-heading {
@@ -438,14 +438,14 @@ body.sketchbook-body.is-locked {
 }
 
 .countdown-clocks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.countdown-clock { min-width: 0; padding: 8px 5px 6px; border: 1px solid #E8DCCB; border-radius: 10px; background: #FFFFFF; text-align: center; }
+.countdown-clock { min-width: 0; padding: 8px 5px 6px; border: 1px solid #D0E2FF; border-radius: 10px; background: #FFFFFF; text-align: center; }
 .countdown-clock h2 { margin-bottom: 5px; font: 700 0.68rem/1.2 var(--font-body); color: var(--ink-color); }
 .countdown-units { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
 .countdown-unit { display: flex; min-width: 0; flex-direction: column; align-items: center; }
 .countdown-value { color: var(--accent-rose); font: 700 clamp(1rem, 2.1vw, 1.35rem)/1 var(--font-heading); font-variant-numeric: tabular-nums; }
 .countdown-unit-label { margin-top: 3px; color: var(--ink-soft); font: 600 0.52rem/1.1 var(--font-body); }
-.countdown-target { margin-top: 6px; color: #7B6A60; font: 600 0.56rem/1.2 var(--font-body); }
-.countdown-finished .countdown-value { color: #76965C; }
+.countdown-target { margin-top: 6px; color: #5B7CA6; font: 600 0.56rem/1.2 var(--font-body); }
+.countdown-finished .countdown-value { color: #0284C7; }
 
 .question-pill-header {
     background: var(--ink-color);
@@ -698,9 +698,9 @@ body.sketchbook-body.is-locked {
     position: absolute;
     height: 24px;
     width: 75px;
-    background-color: #FFE89E;
-    background-image: repeating-linear-gradient(45deg, transparent, transparent 8px, #FFF4CC 8px, #FFF4CC 16px);
-    border: 1px dashed rgba(44, 34, 30, 0.3);
+    background-color: #DBEAFE;
+    background-image: repeating-linear-gradient(45deg, transparent, transparent 8px, #EFF6FF 8px, #EFF6FF 16px);
+    border: 1px dashed rgba(30, 58, 95, 0.3);
     top: -10px;
     left: 50%;
     transform: translateX(-50%) rotate(-2deg);
@@ -800,14 +800,14 @@ body.sketchbook-body.is-locked {
     margin-top: 12px;
 }
 
-.washi-tape.tape-top-left { top: -10px; left: 15px; transform: rotate(-12deg); width: 70px; height: 24px; position: absolute; background: #FFE89E; border: 1px dashed rgba(44,34,30,0.3); }
-.washi-tape.tape-top-right { top: -10px; right: 15px; transform: rotate(10deg); width: 70px; height: 24px; position: absolute; background: #FFE89E; border: 1px dashed rgba(44,34,30,0.3); }
+.washi-tape.tape-top-left { top: -10px; left: 15px; transform: rotate(-12deg); width: 70px; height: 24px; position: absolute; background: #DBEAFE; border: 1px dashed rgba(30,58,95,0.3); }
+.washi-tape.tape-top-right { top: -10px; right: 15px; transform: rotate(10deg); width: 70px; height: 24px; position: absolute; background: #DBEAFE; border: 1px dashed rgba(30,58,95,0.3); }
 
 /* --------------------------------------------------------------------------
    7.5 SECTION 2.3 — MUSIC PLAYER SECTION STYLES
    -------------------------------------------------------------------------- */
 .music-player-card {
-    background: #FFFDF8;
+    background: #FFFFFF;
     border: var(--sketch-border);
     box-shadow: var(--sketch-shadow);
     border-radius: 16px;
@@ -835,7 +835,7 @@ body.sketchbook-body.is-locked {
 .cassette-tape-graphic {
     width: 280px;
     height: 170px;
-    background: #2C221E;
+    background: #1E3A5F;
     border: 3px solid var(--ink-color);
     border-radius: 14px;
     padding: 12px;
@@ -848,8 +848,8 @@ body.sketchbook-body.is-locked {
 }
 
 .cassette-window {
-    background: #4A3A34;
-    border: 2px solid #1A120F;
+    background: #2B4C7E;
+    border: 2px solid #142842;
     border-radius: 20px;
     height: 70px;
     display: flex;
@@ -862,8 +862,8 @@ body.sketchbook-body.is-locked {
 .reel {
     width: 44px;
     height: 44px;
-    background: #FAF6EE;
-    border: 3px solid #1A120F;
+    background: #F8FBFF;
+    border: 3px solid #142842;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -874,7 +874,7 @@ body.sketchbook-body.is-locked {
 .reel-inner {
     width: 14px;
     height: 14px;
-    background: #2C221E;
+    background: #1E3A5F;
     border-radius: 50%;
     position: relative;
 }
@@ -882,7 +882,7 @@ body.sketchbook-body.is-locked {
 .reel-inner::before, .reel-inner::after {
     content: '';
     position: absolute;
-    background: #FAF6EE;
+    background: #F8FBFF;
 }
 .reel-inner::before { top: -6px; left: 4px; width: 6px; height: 26px; }
 .reel-inner::after { top: 4px; left: -6px; width: 26px; height: 6px; }
@@ -900,7 +900,7 @@ body.sketchbook-body.is-locked {
     height: 8px;
     flex: 1;
     margin: 0 10px;
-    background: repeating-linear-gradient(90deg, #1A120F 0, #1A120F 4px, #332621 4px, #332621 8px);
+    background: repeating-linear-gradient(90deg, #142842 0, #142842 4px, #223F66 4px, #223F66 8px);
     border-radius: 4px;
 }
 
@@ -1246,7 +1246,7 @@ body.sketchbook-body.is-locked {
     border-radius: 12px;
     padding: 30px 20px 35px 45px;
     position: relative;
-    background-image: linear-gradient(to bottom, transparent 29px, #E2EEF9 30px);
+    background-image: linear-gradient(to bottom, transparent 29px, #DCEBFF 30px);
     background-size: 100% 30px;
     line-height: 30px;
     opacity: 0;
@@ -1413,7 +1413,7 @@ body.sketchbook-body.is-locked {
    10. SECTION 4 — JUST US
    -------------------------------------------------------------------------- */
 .just-us-card {
-    background: #FFFDF8;
+    background: #FFFFFF;
     border: var(--sketch-border);
     box-shadow: var(--sketch-shadow);
     border-radius: 16px;
@@ -1558,8 +1558,8 @@ body.sketchbook-body.is-locked {
     transform: translateX(-50%) rotate(1deg);
     position: absolute;
     height: 28px;
-    background-color: #FFE89E;
-    border: 1px dashed rgba(44, 34, 30, 0.3);
+    background-color: #DBEAFE;
+    border: 1px dashed rgba(30, 58, 95, 0.3);
 }
 
 .final-title {
@@ -1637,7 +1637,7 @@ body.sketchbook-body.is-locked {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background: rgba(44, 34, 30, 0.65);
+    background: rgba(30, 58, 95, 0.65);
     backdrop-filter: blur(4px);
     z-index: 2000;
     display: flex;
